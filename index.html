@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rahul Jaiswal - CV</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <style>
+      /* Traditional CV styling with Bootstrap enhancements */
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f8f9fa;
+      }
+
+      .cv-container {
+        max-width: 900px;
+        margin: 2rem auto;
+        padding: 2rem;
+        background-color: white;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+      }
+
+      .header {
+        text-align: center;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 2px solid #dee2e6;
+      }
+
+      .name {
+        font-size: 2.5rem;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+        color: #212529;
+      }
+
+      .contact {
+        margin: 1rem 0;
+        font-size: 1rem;
+      }
+
+      .social-links a {
+        color: #495057;
+        text-decoration: none;
+        margin: 0 0.5rem;
+        transition: color 0.3s ease;
+      }
+
+      .social-links a:hover {
+        color: #0d6efd;
+      }
+
+      .section {
+        margin-bottom: 2rem;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #212529;
+        border-bottom: 2px solid #dee2e6;
+        margin-bottom: 1.5rem;
+        padding-bottom: 0.5rem;
+      }
+
+      .entry {
+        margin-bottom: 1.5rem;
+      }
+
+      .entry-title {
+        font-weight: 600;
+        color: #495057;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+      }
+
+      .entry-subtitle {
+        font-style: italic;
+        color: #6c757d;
+        margin-bottom: 0.5rem;
+      }
+
+      .entry-date {
+        font-size: 0.9rem;
+        color: #6c757d;
+      }
+
+      .project-card {
+        border: 1px solid #dee2e6;
+        border-radius: 4px;
+        padding: 1rem;
+        margin-bottom: 1rem;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .project-links {
+        margin-top: 0.5rem;
+      }
+
+      .project-links a {
+        margin-right: 1rem;
+        color: #0d6efd;
+        text-decoration: none;
+      }
+
+      .project-links a:hover {
+        text-decoration: underline;
+      }
+
+      .skills-list {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+      }
+
+      .skills-list li {
+        display: inline;
+        margin-right: 15px;
+      }
+
+      @media print {
+        body {
+          padding: 20px;
+        }
+
+        a {
+          text-decoration: none;
+          color: #333;
+        }
+      }
+      @media print {
+        body {
+          padding: 0;
+          margin: 2cm;
+        }
+      }
+      .header {
+        text-align: center;
+        margin-bottom: 2em;
+        border-bottom: 2px solid #333;
+        padding-bottom: 1em;
+      }
+      h1 {
+        margin: 0;
+        font-size: 24pt;
+        text-transform: uppercase;
+      }
+      h2 {
+        font-size: 14pt;
+        margin-top: 1.5em;
+        border-bottom: 1px solid #666;
+        padding-bottom: 0.3em;
+      }
+      .contact-info {
+        margin: 1em 0;
+        font-size: 11pt;
+      }
+      .section {
+        margin: 1.5em 0;
+      }
+      .entry {
+        margin-bottom: 1em;
+      }
+      .entry-header {
+        font-weight: bold;
+      }
+      .entry-details {
+        margin-top: 0.3em;
+      }
+      .skills-list {
+        columns: 2;
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+      }
+      .skills-list li {
+        margin-bottom: 0.5em;
+      }
+      a {
+        color: #333;
+        text-decoration: none;
+      }
+      @media print {
+        a[href]::after {
+          content: " (" attr(href) ")";
+          font-size: 0.8em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cv-container">
+      <div class="header">
+        <div class="name">RAHUL JAISWAL</div>
+        <div class="contact">
+          <div>
+            <i class="bi bi-envelope"></i> rahuljaiswal8240@gmail.com |
+            <i class="bi bi-phone"></i> 7477091868
+          </div>
+          <div><i class="bi bi-geo-alt"></i> Pithampur, Indore, India</div>
+          <div class="social-links mt-2">
+            <a
+              href="https://linkedin.com/in/rahul-jaiswal-2934a7217"
+              target="_blank"
+            >
+              <i class="bi bi-linkedin"></i> LinkedIn
+            </a>
+            <a
+              href="https://github.com/rahuljaiswal-1?tab=repositories"
+              target="_blank"
+            >
+              <i class="bi bi-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">PROFESSIONAL SUMMARY</div>
+        <p>
+          Software Development Engineer with expertise in web development.
+          Proficient in front-end technologies and full-stack development.
+          Skilled in delivering cross-browser compatible web solutions using
+          modern development tools and frameworks.
+        </p>
+      </div>
+
+      <div class="section">
+        <div class="section-title">WORK EXPERIENCE</div>
+        <div class="entry">
+          <div class="entry-title">
+            React Developer<span class="entry-date">July 2023 - Present</span>
+          </div>
+          <div class="entry-subtitle">Web N Soft Solution, Indore</div>
+          <div class="entry-subtitle">Geekyness</div>
+          <ul>
+            <li>
+              Lead website development projects from initial design to final
+              deployment
+            </li>
+            <li>
+              Ensure cross-browser and multi-platform compatibility across all
+              projects
+            </li>
+            <li>
+              Design and implement database architectures for user management
+              and document handling
+            </li>
+            <li>
+              Develop authentication and authorization systems using React and
+              Tailwind CSS
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">EDUCATION</div>
+        <div class="entry">
+          <div class="entry-title">
+            Master of Computer Applications<span class="entry-date"
+              >2021 - 2023</span
+            >
+          </div>
+          <div class="entry-subtitle">
+            Mathuradevi Institute of Technology & Management, Indore
+          </div>
+        </div>
+        <div class="entry">
+          <div class="entry-title">
+            Bachelor of Computer Applications<span class="entry-date"
+              >2018 - 2021</span
+            >
+          </div>
+          <div class="entry-subtitle">
+            Sant Singaji Institute Science and Management, Dewas
+          </div>
+        </div>
+        <div class="entry">
+          <div class="entry-title">
+            High Secondary School<span class="entry-date">2016 - 2018</span>
+          </div>
+          <div class="entry-subtitle">Sharda Vidhya Mandir, Nasrullaganj</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">TECHNICAL SKILLS</div>
+        <ul class="skills-list">
+          <div><li>React</li></div>
+          <div><li>Tailwind CSS</li></div>
+          <div><li>C</li></div>
+          <div>
+            <div><li>PHP</li></div>
+          </div>
+          <div>
+            <div><li>DBMS</li></div>
+          </div>
+          <div><li>HTML5</li></div>
+
+          <li>CSS3</li>
+          <div>
+            <div><li>JavaScript</li></div>
+          </div>
+          <div>
+            <div><li>React Native</li></div>
+          </div>
+          <div><li>Bootstrap 4</li></div>
+          <div><li>SQL</li></div>
+          <li>Angular</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-title">PROJECTS</div>
+
+        <div class="project-card">
+          <div class="entry-title">
+            Movie-ShortVerse
+            <span class="entry-date">Oct 2025 - Nov 2025</span>
+          </div>
+          <ul class="mt-2 mb-2">
+            <li>
+              Developed a comprehensive system for managing hotel operations
+            </li>
+            <li>
+              Implemented secure admin portal for managing customers, rooms,
+              employees, and drivers
+            </li>
+            <li>
+              Created efficient database design for optimal data management
+            </li>
+          </ul>
+          <div class="project-links">
+            <a href="://github.com/rahuljaiswal-1/Quiz" target="_blank">
+              <i class="bi bi-github"></i> View Code
+            </a>
+            <a
+              href="https://github.com/rahuljaiswal-1/Movie-ShortVerse"
+              target="_blank"
+            >
+              <i class="bi bi-box-arrow-up-right"></i> Live Demo
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="entry-title">
+            QUIZ
+            <span class="entry-date">Sep 2025</span>
+          </div>
+          <ul class="mt-2 mb-2">
+            <li>
+              Designed and developed a responsive quiz website using React and
+              Tailwind CSS
+            </li>
+            <li>
+              Implemented modern UI/UX principles for optimal user experience
+            </li>
+            <li>
+              Integrated GitHub API to dynamically display project repositories
+            </li>
+          </ul>
+          <div class="project-links">
+            <a href="http://github.com/rahuljaiswal-1/Quiz" target="_blank">
+              <i class="bi bi-github"></i> View Code
+            </a>
+            <a href="http://github.com/rahuljaiswal-1/Quiz" target="_blank">
+              <i class="bi bi-box-arrow-up-right"></i> Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">LANGUAGES</div>
+        <ul>
+          <li>Hindi (Full Professional Proficiency)</li>
+          <li>English (Full Professional Proficiency)</li>
+        </ul>
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </div>
+  </body>
+</html>
